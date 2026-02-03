@@ -19,11 +19,11 @@ This project demonstrates form validation, mock authentication, and clean fronte
 
 **Login Page:**
 
-<img src="images/login.png" alt="Login Page" width="600">
+<img src="images/login.png" alt="Login Page" >
 
 **Signup Page:**
 
-<img src="images/signup.png" alt="Signup Page" width="600">
+<img src="images/signup.png" alt="Signup Page" >
 
 ---
 
